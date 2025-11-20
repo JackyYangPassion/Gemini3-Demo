@@ -1,0 +1,5 @@
+{
+  "name": "CapCut AI Studio",
+  "description": "A modern, web-based video editor featuring AI-powered asset generation using Gemini, Imagen, and Veo models.",
+  "requestFramePermissions": []
+}
